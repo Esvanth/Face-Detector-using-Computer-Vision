@@ -1,0 +1,46 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual env
+venv/
+env/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables / secrets
+*.env
+.env
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+
+# Videos / big data files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Generated reports / outputs
+*.csv
+*.xlsx
+output/
+results/
